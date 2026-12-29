@@ -1,0 +1,30 @@
+{
+  "model_version": "PCMTNv2-regularized",
+  "checkpoint": "poc_results_v3/pcmtn_v2_best.mdlus",
+  "best_epoch": 16,
+  "best_val_loss": 0.0775,
+  "model_parameters": 192942,
+  "tcn_levels": 4,
+  "tcn_hidden": 64,
+  "rf_steps": 61,
+  "rf_hours": 10.2,
+  "head_dropout": 0.35,
+  "weight_decay": 0.0005,
+  "smote_hazards": [
+    "heat",
+    "fire",
+    "flood",
+    "leak"
+  ],
+  "smote_ratio": 0.6,
+  "early_stop_patience": 8,
+  "train_samples": 65867,
+  "val_samples": 3075,
+  "test_samples": 3076,
+  "mean_accuracy": 0.9326,
+  "mean_precision": 0.7525,
+  "mean_recall": 0.7959,
+  "mean_f1": 0.7709,
+  "mean_auc": 0.9556,
+  "physics_role": "training penalty only \u2014 no inference override"
+}
